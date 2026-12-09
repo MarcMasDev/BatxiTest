@@ -1,0 +1,125 @@
+{
+  "title": "1. Asíntotas",
+  "created": "",
+  "cooldownHours": 0,
+  "variants": [
+    {
+      "questions": [
+        {
+          "text": "Las asíntotas verticales de f(x) = (x + 2)/(x<sup>2</sup> - x - 6) son:",
+          "answers": [
+            "Solo x = 3",
+            "x = 3 y x = -2",
+            "Solo x = -2",
+            "No tiene"
+          ],
+          "correct": 0,
+          "explanation": "x<sup>2</sup> - x - 6 = (x - 3)(x + 2). En x = -2 el límite es -1/5 (finito): no hay AV."
+        },
+        {
+          "text": "La asíntota horizontal de f(x) = (3x - 1)/(x + 4) es:",
+          "answers": [
+            "y = -1/4",
+            "x = -4",
+            "y = 0",
+            "y = 3"
+          ],
+          "correct": 3,
+          "explanation": "lim<sub>x→±∞</sub> f(x) = 3."
+        },
+        {
+          "text": "Una función racional con numerador de grado 2 y denominador de grado 1 tiene siempre:",
+          "answers": [
+            "Asíntota horizontal",
+            "Asíntota oblicua",
+            "Asíntotas horizontal y oblicua",
+            "Ninguna asíntota no vertical"
+          ],
+          "correct": 1,
+          "explanation": "Grado num. = grado den. + 1 → oblicua (y entonces no hay horizontal)."
+        },
+        {
+          "text": "lim<sub>x→2<sup>+</sup></sub> 1/(x - 2) vale:",
+          "answers": [
+            "-∞",
+            "+∞",
+            "0",
+            "1/2"
+          ],
+          "correct": 1,
+          "explanation": "Para x un poco mayor que 2, x - 2 es positivo y pequeño."
+        },
+        {
+          "text": "La asíntota oblicua de f(x) = (x<sup>2</sup> + x)/(x - 2) es:",
+          "answers": [
+            "y = x + 1",
+            "y = x - 2",
+            "y = x + 3",
+            "y = x + 6"
+          ],
+          "correct": 2,
+          "explanation": "m = 1, n = lim 3x/(x - 2) = 3."
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "text": "Las asíntotas verticales de f(x) = (x - 1)/(x<sup>2</sup> + x - 2) son:",
+          "answers": [
+            "Solo x = -2",
+            "x = 1 y x = -2",
+            "Solo x = 1",
+            "No tiene"
+          ],
+          "correct": 0,
+          "explanation": "x<sup>2</sup> + x - 2 = (x + 2)(x - 1). En x = 1 el límite es 1/3 (finito): no hay AV."
+        },
+        {
+          "text": "La asíntota horizontal de f(x) = (2x + 5)/(x - 3) es:",
+          "answers": [
+            "y = -5/3",
+            "x = 3",
+            "y = 0",
+            "y = 2"
+          ],
+          "correct": 3,
+          "explanation": "lim<sub>x→±∞</sub> f(x) = 2."
+        },
+        {
+          "text": "Una función racional con numerador de grado 3 y denominador de grado 3 tiene siempre:",
+          "answers": [
+            "Asíntota horizontal",
+            "Asíntota oblicua",
+            "Asíntotas horizontal y oblicua",
+            "Ninguna asíntota no vertical"
+          ],
+          "correct": 0,
+          "explanation": "Grado num. = grado den. → horizontal (y entonces no hay oblicua)."
+        },
+        {
+          "text": "lim<sub>x→3<sup>-</sup></sub> 1/(x - 3) vale:",
+          "answers": [
+            "-∞",
+            "+∞",
+            "0",
+            "1/3"
+          ],
+          "correct": 0,
+          "explanation": "Para x un poco menor que 3, x - 3 es negativo y pequeño."
+        },
+        {
+          "text": "La asíntota oblicua de f(x) = (x<sup>2</sup> + 3x)/(x - 1) es:",
+          "answers": [
+            "y = x + 3",
+            "y = x - 1",
+            "y = x + 4",
+            "y = x + 8"
+          ],
+          "correct": 2,
+          "explanation": "m = 1, n = lim 4x/(x - 1) = 4."
+        }
+      ]
+    }
+  ]
+}

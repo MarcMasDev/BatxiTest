@@ -1,0 +1,125 @@
+{
+  "title": "3. Curvatura y recta tangente",
+  "created": "",
+  "cooldownHours": 0,
+  "variants": [
+    {
+      "questions": [
+        {
+          "text": "El punto de inflexión de f(x) = x<sup>3</sup> - 6x<sup>2</sup> + 4 es:",
+          "answers": [
+            "(0, 4)",
+            "(2, -12)",
+            "(4, -28)",
+            "(2, -4)"
+          ],
+          "correct": 1,
+          "explanation": "f''(x) = 6x - 12 = 0 → x = 2; f(2) = -12."
+        },
+        {
+          "text": "Para f(x) = x<sup>4</sup>, en x = 0:",
+          "answers": [
+            "Hay un punto de inflexión porque f''(0) = 0",
+            "Hay un máximo",
+            "Hay un mínimo y no un punto de inflexión",
+            "No es derivable"
+          ],
+          "correct": 2,
+          "explanation": "f''(x) = 12x<sup>2</sup> ≥ 0 no cambia de signo; f' pasa de - a +: mínimo."
+        },
+        {
+          "text": "La función f(x) = ln x es:",
+          "answers": [
+            "Cóncava hacia arriba (U) en todo su dominio",
+            "U en (0, 1) y ∩ en (1, +∞)",
+            "Tiene un punto de inflexión en x = 1",
+            "Cóncava hacia abajo (∩) en todo su dominio"
+          ],
+          "correct": 3,
+          "explanation": "f''(x) = -1/x<sup>2</sup> < 0 para todo x > 0."
+        },
+        {
+          "text": "La recta tangente a f(x) = x<sup>3</sup> en x = 2 es:",
+          "answers": [
+            "y = 12x - 16",
+            "y = 12x - 8",
+            "y = 3x + 2",
+            "y = 6x - 4"
+          ],
+          "correct": 0,
+          "explanation": "f(2) = 8, f'(2) = 12: y - 8 = 12(x - 2)."
+        },
+        {
+          "text": "¿En qué punto la tangente a f(x) = x<sup>2</sup> + 2x es paralela a la recta y = 6x - 1?",
+          "answers": [
+            "(2, 8)",
+            "(3, 15)",
+            "(6, 48)",
+            "(1, 3)"
+          ],
+          "correct": 0,
+          "explanation": "Pendiente 6: f'(x) = 2x + 2 = 6 → x = 2, f(2) = 8."
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "text": "El punto de inflexión de f(x) = x<sup>3</sup> - 9x<sup>2</sup> + 5 es:",
+          "answers": [
+            "(0, 5)",
+            "(3, -49)",
+            "(6, -103)",
+            "(3, -22)"
+          ],
+          "correct": 1,
+          "explanation": "f''(x) = 6x - 18 = 0 → x = 3; f(3) = -49."
+        },
+        {
+          "text": "Para f(x) = -x<sup>4</sup>, en x = 0:",
+          "answers": [
+            "Hay un punto de inflexión porque f''(0) = 0",
+            "Hay un mínimo",
+            "Hay un máximo y no un punto de inflexión",
+            "No es derivable"
+          ],
+          "correct": 2,
+          "explanation": "f''(x) = -12x<sup>2</sup> ≤ 0 no cambia de signo; f' pasa de + a -: máximo."
+        },
+        {
+          "text": "La función f(x) = e<sup>x</sup> es:",
+          "answers": [
+            "Cóncava hacia arriba (U) en todo su dominio",
+            "U en (-∞, 0) y ∩ en (0, +∞)",
+            "Tiene un punto de inflexión en x = 0",
+            "Cóncava hacia abajo (∩) en todo su dominio"
+          ],
+          "correct": 0,
+          "explanation": "f''(x) = e<sup>x</sup> > 0 para todo x."
+        },
+        {
+          "text": "La recta tangente a f(x) = x<sup>3</sup> en x = 1 es:",
+          "answers": [
+            "y = 3x - 2",
+            "y = 3x + 1",
+            "y = x + 2",
+            "y = 2x - 1"
+          ],
+          "correct": 0,
+          "explanation": "f(1) = 1, f'(1) = 3: y - 1 = 3(x - 1)."
+        },
+        {
+          "text": "¿En qué punto la tangente a f(x) = x<sup>2</sup> - 4x es paralela a la recta y = 2x + 5?",
+          "answers": [
+            "(3, -3)",
+            "(2, -4)",
+            "(1, -3)",
+            "(4, 0)"
+          ],
+          "correct": 0,
+          "explanation": "Pendiente 2: f'(x) = 2x - 4 = 2 → x = 3, f(3) = -3."
+        }
+      ]
+    }
+  ]
+}

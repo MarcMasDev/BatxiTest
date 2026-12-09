@@ -1,0 +1,125 @@
+{
+  "title": "4. Problemas de optimización",
+  "created": "",
+  "cooldownHours": 0,
+  "variants": [
+    {
+      "questions": [
+        {
+          "text": "De los rectángulos de área 64 cm<sup>2</sup>, el de perímetro mínimo tiene perímetro:",
+          "answers": [
+            "32 cm",
+            "64 cm",
+            "34 cm",
+            "40 cm"
+          ],
+          "correct": 0,
+          "explanation": "P(x) = 2x + 128/x, P' = 2 - 128/x<sup>2</sup> = 0 → x = 8: cuadrado de lado 8."
+        },
+        {
+          "text": "El valor mínimo de x + 1/x para x > 0 es:",
+          "answers": [
+            "1",
+            "0",
+            "1/2",
+            "2"
+          ],
+          "correct": 3,
+          "explanation": "1 - 1/x<sup>2</sup> = 0 → x = 1; valor 1 + 1 = 2."
+        },
+        {
+          "text": "De una lámina cuadrada de 12 cm de lado se recortan cuadrados de lado x en las esquinas para hacer una caja sin tapa. El volumen es máximo si x vale:",
+          "answers": [
+            "3 cm",
+            "6 cm",
+            "2 cm",
+            "4 cm"
+          ],
+          "correct": 2,
+          "explanation": "V(x) = x(12 - 2x)<sup>2</sup>, V'(x) = (12 - 2x)(12 - 6x) = 0 → x = 2 (x = 6 da V = 0)."
+        },
+        {
+          "text": "Con 80 m de valla se cierra un terreno rectangular junto a un río (el lado del río no se valla). El área máxima es:",
+          "answers": [
+            "400 m<sup>2</sup>",
+            "1600 m<sup>2</sup>",
+            "600 m<sup>2</sup>",
+            "800 m<sup>2</sup>"
+          ],
+          "correct": 3,
+          "explanation": "2x + y = 80, A(x) = x(80 - 2x), A' = 80 - 4x = 0 → x = 20, y = 40."
+        },
+        {
+          "text": "En un problema de optimización has obtenido A'(x<sub>0</sub>) = 0. Para asegurar que en x<sub>0</sub> hay un <b>máximo</b> compruebas que:",
+          "answers": [
+            "A''(x<sub>0</sub>) > 0",
+            "A(x<sub>0</sub>) > 0",
+            "A''(x<sub>0</sub>) < 0",
+            "A''(x<sub>0</sub>) = 0"
+          ],
+          "correct": 2,
+          "explanation": "Criterio de la segunda derivada: A''(x<sub>0</sub>) < 0 → máximo."
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "text": "De los rectángulos de área 100 cm<sup>2</sup>, el de perímetro mínimo tiene perímetro:",
+          "answers": [
+            "40 cm",
+            "100 cm",
+            "50 cm",
+            "52 cm"
+          ],
+          "correct": 0,
+          "explanation": "P(x) = 2x + 200/x, P' = 2 - 200/x<sup>2</sup> = 0 → x = 10: cuadrado de lado 10."
+        },
+        {
+          "text": "El valor mínimo de x + 4/x para x > 0 es:",
+          "answers": [
+            "2",
+            "0",
+            "1",
+            "4"
+          ],
+          "correct": 3,
+          "explanation": "1 - 4/x<sup>2</sup> = 0 → x = 2; valor 2 + 2 = 4."
+        },
+        {
+          "text": "De una lámina cuadrada de 18 cm de lado se recortan cuadrados de lado x en las esquinas para hacer una caja sin tapa. El volumen es máximo si x vale:",
+          "answers": [
+            "6 cm",
+            "9 cm",
+            "3 cm",
+            "2 cm"
+          ],
+          "correct": 2,
+          "explanation": "V(x) = x(18 - 2x)<sup>2</sup>, V'(x) = (18 - 2x)(18 - 6x) = 0 → x = 3 (x = 9 da V = 0)."
+        },
+        {
+          "text": "Con 120 m de valla se cierra un terreno rectangular junto a un río (el lado del río no se valla). El área máxima es:",
+          "answers": [
+            "900 m<sup>2</sup>",
+            "3600 m<sup>2</sup>",
+            "1200 m<sup>2</sup>",
+            "1800 m<sup>2</sup>"
+          ],
+          "correct": 3,
+          "explanation": "2x + y = 120, A(x) = x(120 - 2x), A' = 120 - 4x = 0 → x = 30, y = 60."
+        },
+        {
+          "text": "En un problema de optimización has obtenido A'(x<sub>0</sub>) = 0. Para asegurar que en x<sub>0</sub> hay un <b>mínimo</b> compruebas que:",
+          "answers": [
+            "A''(x<sub>0</sub>) > 0",
+            "A(x<sub>0</sub>) > 0",
+            "A''(x<sub>0</sub>) < 0",
+            "A''(x<sub>0</sub>) = 0"
+          ],
+          "correct": 0,
+          "explanation": "Criterio de la segunda derivada: A''(x<sub>0</sub>) > 0 → mínimo."
+        }
+      ]
+    }
+  ]
+}

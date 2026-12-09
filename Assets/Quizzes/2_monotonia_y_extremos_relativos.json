@@ -1,0 +1,125 @@
+{
+  "title": "2. Monotonía y extremos relativos",
+  "created": "",
+  "cooldownHours": 0,
+  "variants": [
+    {
+      "questions": [
+        {
+          "text": "El máximo relativo de f(x) = x<sup>3</sup> - 12x está en:",
+          "answers": [
+            "(-2, 16)",
+            "(2, -16)",
+            "(-2, -16)",
+            "(0, 0)"
+          ],
+          "correct": 0,
+          "explanation": "f'(x) = 3x<sup>2</sup> - 12 = 0 → x = ±2; f''(-2) < 0."
+        },
+        {
+          "text": "f(x) = -x<sup>3</sup> + 3x<sup>2</sup> es creciente en:",
+          "answers": [
+            "(-∞, 0)",
+            "(2, +∞)",
+            "(0, 2)",
+            "(-∞, 0) U (2, +∞)"
+          ],
+          "correct": 2,
+          "explanation": "f'(x) = -3x(x - 2) > 0 ↔ 0 < x < 2."
+        },
+        {
+          "text": "La función f(x) = ln x - x tiene:",
+          "answers": [
+            "Un mínimo en (1, -1)",
+            "Un máximo en (0, 0)",
+            "Ningún extremo",
+            "Un máximo en (1, -1)"
+          ],
+          "correct": 3,
+          "explanation": "f'(x) = 1/x - 1 = 0 → x = 1; f''(1) = -1 < 0."
+        },
+        {
+          "text": "Si f' es positiva a la izquierda de a y negativa a la derecha (y f es continua en a), en x = a hay:",
+          "answers": [
+            "Un mínimo relativo",
+            "Un máximo relativo",
+            "Un punto de inflexión",
+            "Una asíntota vertical"
+          ],
+          "correct": 1,
+          "explanation": "Crece y luego decrece → máximo."
+        },
+        {
+          "text": "El mínimo relativo de f(x) = x<sup>2</sup>/(x - 1) está en:",
+          "answers": [
+            "(0, 0)",
+            "(1, 1)",
+            "(-2, -4/3)",
+            "(2, 4)"
+          ],
+          "correct": 3,
+          "explanation": "f'(x) = x(x - 2)/(x - 1)<sup>2</sup>; signo +, -, -, + (excluyendo x = 1) → mín. en x = 2."
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "text": "El máximo relativo de f(x) = x<sup>3</sup> - 27x está en:",
+          "answers": [
+            "(-3, 54)",
+            "(3, -54)",
+            "(-3, -54)",
+            "(0, 0)"
+          ],
+          "correct": 0,
+          "explanation": "f'(x) = 3x<sup>2</sup> - 27 = 0 → x = ±3; f''(-3) < 0."
+        },
+        {
+          "text": "f(x) = -x<sup>3</sup> + 6x<sup>2</sup> es creciente en:",
+          "answers": [
+            "(-∞, 0)",
+            "(4, +∞)",
+            "(0, 4)",
+            "(-∞, 0) U (4, +∞)"
+          ],
+          "correct": 2,
+          "explanation": "f'(x) = -3x(x - 4) > 0 ↔ 0 < x < 4."
+        },
+        {
+          "text": "La función f(x) = x - ln x tiene:",
+          "answers": [
+            "Un mínimo en (1, 1)",
+            "Un máximo en (0, 0)",
+            "Ningún extremo",
+            "Un máximo en (1, 1)"
+          ],
+          "correct": 0,
+          "explanation": "f'(x) = 1 - 1/x = 0 → x = 1; f''(1) = 1 > 0."
+        },
+        {
+          "text": "Si f' es negativa a la izquierda de a y positiva a la derecha (y f es continua en a), en x = a hay:",
+          "answers": [
+            "Un mínimo relativo",
+            "Un máximo relativo",
+            "Un punto de inflexión",
+            "Una asíntota vertical"
+          ],
+          "correct": 0,
+          "explanation": "Decrece y luego crece → mínimo."
+        },
+        {
+          "text": "El mínimo relativo de f(x) = x<sup>2</sup>/(x - 2) está en:",
+          "answers": [
+            "(0, 0)",
+            "(2, 4)",
+            "(-4, -8/3)",
+            "(4, 8)"
+          ],
+          "correct": 3,
+          "explanation": "f'(x) = x(x - 4)/(x - 2)<sup>2</sup>; signo +, -, -, + (excluyendo x = 2) → mín. en x = 4."
+        }
+      ]
+    }
+  ]
+}

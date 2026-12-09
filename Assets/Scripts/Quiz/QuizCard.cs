@@ -56,7 +56,7 @@ public class QuizCard : MonoBehaviour
         if (quiz == null) return;
 
         int attempts = QuizProgress.GetSpacedAttempts(quiz);
-        int toComplete = balance.repetitionsToComplete;
+        int toComplete = QuizProgress.GetRepetitionsToComplete(quiz, balance);
 
         titleText.text = quiz.title;
         progressSlider.maxValue = toComplete;

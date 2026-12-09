@@ -15,15 +15,21 @@ public static class QuizProgress
         return PlayerPrefs.GetInt(Key(quiz) + "_Score" + attempt, 0);
     }
 
+    //Repasos para completar el test: uno por versión si tiene versiones; si no, los del balance
+    public static int GetRepetitionsToComplete(QuizData quiz, ProgressionBalance balance)
+    {
+        return quiz.variants.Count > 0 ? quiz.variants.Count : balance.repetitionsToComplete;
+    }
+
     public static bool IsCompleted(QuizData quiz, ProgressionBalance balance)
     {
-        return GetSpacedAttempts(quiz) >= balance.repetitionsToComplete;
+        return GetSpacedAttempts(quiz) >= GetRepetitionsToComplete(quiz, balance);
     }
 
     //El siguiente repaso es el que completa el test: sus recompensas se multiplican. Si no, x1
     public static int GetRewardMultiplier(QuizData quiz, ProgressionBalance balance)
     {
-        bool completesTest = GetSpacedAttempts(quiz) + 1 == balance.repetitionsToComplete;
+        bool completesTest = GetSpacedAttempts(quiz) + 1 == GetRepetitionsToComplete(quiz, balance);
         return completesTest ? balance.completionMultiplier : 1;
     }
 

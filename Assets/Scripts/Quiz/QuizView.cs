@@ -51,6 +51,7 @@ public class QuizView : MonoBehaviour
     [SerializeField] private UnityEvent onLevelCompleted;
 
     private QuizData quiz;
+    private List<QuestionData> questions; //Las de este repaso (si el test tiene versiones, cambian de un repaso a otro)
     private int questionIndex;
     private int correctCount;
     private List<Button> answerButtons = new List<Button>();
@@ -78,7 +79,10 @@ public class QuizView : MonoBehaviour
         titleText.text = quiz.title;
         levelText.text = GetAttemptName();
 
-        for (int i = 0; i < quiz.questions.Count; i++)
+        //Con versiones: el primer repaso usa la 1, el segundo la 2, y luego vuelta a empezar
+        questions = quiz.GetQuestions(QuizProgress.GetSpacedAttempts(quiz));
+
+        for (int i = 0; i < questions.Count; i++)
         {
             questionOrder.Add(i);
         }
@@ -91,7 +95,7 @@ public class QuizView : MonoBehaviour
     private string GetAttemptName()
     {
         if (QuizProgress.IsCompleted(quiz, balance)) return spacedName;
-        return string.Format(spacedProgressName, QuizProgress.GetSpacedAttempts(quiz) + 1, balance.repetitionsToComplete);
+        return string.Format(spacedProgressName, QuizProgress.GetSpacedAttempts(quiz) + 1, QuizProgress.GetRepetitionsToComplete(quiz, balance));
     }
 
     //Enseña la pregunta actual con un botón por respuesta
@@ -100,9 +104,9 @@ public class QuizView : MonoBehaviour
         ClearAnswers();
         nextButton.gameObject.SetActive(false);
 
-        QuestionData question = quiz.questions[questionOrder[questionIndex]];
-        progressText.text = string.Format(questionProgress, questionIndex + 1, quiz.questions.Count);
-        progressSlider.maxValue = quiz.questions.Count;
+        QuestionData question = questions[questionOrder[questionIndex]];
+        progressText.text = string.Format(questionProgress, questionIndex + 1, questions.Count);
+        progressSlider.maxValue = questions.Count;
         progressSlider.value = questionIndex + 1;
         questionText.text = question.text;
 
@@ -167,7 +171,7 @@ public class QuizView : MonoBehaviour
     private void NextQuestion()
     {
         questionIndex++;
-        if (questionIndex < quiz.questions.Count) ShowQuestion();
+        if (questionIndex < questions.Count) ShowQuestion();
         else FinishAttempt();
     }
 
@@ -194,7 +198,7 @@ public class QuizView : MonoBehaviour
 
         progressText.text = "";
         progressSlider.gameObject.SetActive(false);
-        questionText.text = string.Format(resultSummary, levelText.text, correctCount, quiz.questions.Count);
+        questionText.text = string.Format(resultSummary, levelText.text, correctCount, questions.Count);
         ShowEndButtons();
     }
 
