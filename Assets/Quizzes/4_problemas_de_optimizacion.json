@@ -98,15 +98,15 @@
           "explanation": "V(x) = x(18 - 2x)<sup>2</sup>, V'(x) = (18 - 2x)(18 - 6x) = 0 → x = 3 (x = 9 da V = 0)."
         },
         {
-          "text": "Con 120 m de valla se cierra un terreno rectangular junto a un río (el lado del río no se valla). El área máxima es:",
+          "text": "Con 100 m de valla se cierra un terreno rectangular junto a un río (el lado del río no se valla). El área máxima es:",
           "answers": [
-            "900 m<sup>2</sup>",
-            "3600 m<sup>2</sup>",
-            "1200 m<sup>2</sup>",
-            "1800 m<sup>2</sup>"
+            "625 m<sup>2</sup>",
+            "2500 m<sup>2</sup>",
+            "750 m<sup>2</sup>",
+            "1250 m<sup>2</sup>"
           ],
           "correct": 3,
-          "explanation": "2x + y = 120, A(x) = x(120 - 2x), A' = 120 - 4x = 0 → x = 30, y = 60."
+          "explanation": "2x + y = 100, A(x) = x(100 - 2x), A' = 100 - 4x = 0 → x = 25, y = 50."
         },
         {
           "text": "En un problema de optimización has obtenido A'(x<sub>0</sub>) = 0. Para asegurar que en x<sub>0</sub> hay un <b>mínimo</b> compruebas que:",
