@@ -105,6 +105,7 @@ public class QuizCard : MonoBehaviour
 
     public void Play()
     {
+        SoundManager.Instance.PlaySound(SoundId.play);
         QuizLauncher.Play(quiz); //Abre la escena del quiz
     }
 }

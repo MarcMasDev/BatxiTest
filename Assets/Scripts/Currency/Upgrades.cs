@@ -63,6 +63,8 @@ public static class Upgrades
 
         PlayerPrefs.SetInt(Key(upgrade), GetLevel(upgrade) + 1);
         Currencies.Spend(currency, price);
+
+        SoundManager.Instance.PlaySound(SoundId.upgrade);
         return true;
     }
 

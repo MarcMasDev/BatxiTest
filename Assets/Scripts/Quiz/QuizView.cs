@@ -145,12 +145,22 @@ public class QuizView : MonoBehaviour
             else answer.Dim();
         }
 
-        //Al acertar, la inteligencia que suma sale de la respuesta
-        if (correct && floatingXp != null)
+        if (correct)
         {
-            int xp = balance.brainPerAnswer.Evaluate(Upgrades.GetLevel(Upgrade.Brain)) * QuizProgress.GetRewardMultiplier(quiz, balance);
-            floatingXp.Spawn(answerButtons[shownOrder.IndexOf(answerIndex)].transform, xp, yOffset);
+            SoundManager.Instance.PlaySound(SoundId.correct);
+
+            if (floatingXp != null) //Al acertar, la inteligencia que suma sale de la respuesta
+            {
+                int xp = balance.brainPerAnswer.Evaluate(Upgrades.GetLevel(Upgrade.Brain)) * QuizProgress.GetRewardMultiplier(quiz, balance);
+                floatingXp.Spawn(answerButtons[shownOrder.IndexOf(answerIndex)].transform, xp, yOffset);
+            }
         }
+        else
+        {
+            SoundManager.Instance.PlaySound(SoundId.incorrect);
+        }
+
+
 
         //El botón de Siguiente también lo dice
         char correctLetter = GetLetter(shownOrder.IndexOf(question.correct));

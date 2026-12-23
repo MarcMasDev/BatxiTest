@@ -41,6 +41,7 @@ public class FlyingCurrency : MonoBehaviour
 
     public void Fly()
     {
+        SoundManager.Instance.PlaySound(SoundId.rewards);
         for (int i = 0; i < count; i++)
         {
             StartCoroutine(FlyOne(i * 0.06f));

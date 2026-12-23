@@ -20,6 +20,8 @@ public class FloatingCurrency : MonoBehaviour
         RectTransform rect = (RectTransform)copy.transform;
         rect.anchoredPosition += new Vector2(0, yOffset);
 
+        SoundManager.Instance.PlaySound(SoundId.floatReward);
+
         copy.StartCoroutine(copy.Float());
     }
 
