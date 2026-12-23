@@ -32,14 +32,12 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private GameObject audioIconON;
     [SerializeField] private GameObject audioIconOFF;
 
-    private float vol = 0;
+    private static bool muted; //Se mantiene al cambiar de escena
+
     private void Awake()
     {
-        if (Instance != null && Instance != this)
-        {
-            Destroy(gameObject);
-            return;
-        }
+        //Se queda el nuevo: es el que tiene el botón y los iconos de esta escena
+        if (Instance != null) Destroy(Instance.gameObject);
 
         Instance = this;
 
@@ -47,12 +45,13 @@ public class SoundManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
 
         audioSource = GetComponent<AudioSource>();
-        vol = audioSource.volume;
 
         foreach (Sound sound in sounds)
         {
             soundLookup.Add(sound.id, sound);
         }
+
+        ApplyMute();
     }
 
     public void PlaySound(SoundId id)
@@ -63,13 +62,14 @@ public class SoundManager : MonoBehaviour
 
     public void Mute()
     {
-        audioIconON.SetActive(!audioIconON.activeInHierarchy);
-        audioIconOFF.SetActive(!audioIconON.activeInHierarchy);
-        if (audioSource.volume == 0)
-        {
-            audioSource.volume = vol;
-            return;
-        }
-        audioSource.volume = 0f;
+        muted = !muted;
+        ApplyMute();
+    }
+
+    private void ApplyMute()
+    {
+        audioSource.mute = muted;
+        audioIconON.SetActive(!muted);
+        audioIconOFF.SetActive(muted);
     }
 }
